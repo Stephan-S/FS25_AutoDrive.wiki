@@ -5,3 +5,4 @@ FS25 Repo Migration
 | GUI: ADColorSettingsGui | Tommo | |
 | GUI: ADScanConfirmationGui | Tommo | |
 | GUI: Settings | Balu | |
+| InGameMenuAIFrame | | |

@@ -6,3 +6,4 @@ FS25 Repo Migration
 | GUI: ADScanConfirmationGui | Tommo | |
 | GUI: Settings | Balu | |
 | InGameMenuAIFrame | | |
+| CollisionFlags | Balu | |

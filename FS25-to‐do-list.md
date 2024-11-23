@@ -7,4 +7,4 @@ FS25 Repo Migration
 | GUI: Settings | Balu | |
 | InGameMenuAIFrame | | |
 | CollisionFlags | Balu | |
-| adParseSplines + createJunctionCommand | Tommo | |
+| adParseSplines + createJunctionCommand | Tommo | :white_check_mark: |

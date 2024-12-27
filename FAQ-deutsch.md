@@ -15,6 +15,9 @@ Diese verschwinden automatisch, wenn man das Streckennetz-Debugging deaktiviert.
 -  braun = in beide Richtungen befahrbar (Nebenstrasse)
 -  hellblau = wird rückwärts befahren
  
+**Ist AD Multiplayer-fähig?**  
+Du kannst AD im SP, gehosteten MP und auf einem Server benutzen. Es gibt nur 2 Sachen, welchen auf einem Server nicht funktionieren: der Routenmanager und die automatische Erstellung eines Routennetzes, wenn im Savegame keines vorhanden ist.
+ 
 **AutoDrive startet nicht / wird nicht in der Modliste angezeigt**  
 Löche alle ZIP Dateien mit dem Namen "AutoDrive" aus deinem mods-Ordner raus.  
 Lade anschließend die Datei von hier neu runter: https://github.com/Stephan-S/FS25_AutoDrive/releases/latest/download/FS25_AutoDrive.zip  

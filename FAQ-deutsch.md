@@ -4,6 +4,7 @@
 - 2_ = Winkel für rückwärts fahren ist größer als 90° 
 - 3_ = Anfang einer Einwegstrecke ohne Verbindung 
 - 4_ = Anfang oder Ende einer beidseitigen Strecke ohne Verbindung 
+- 5_ = Wegpunkte liegen übereinander 
 - 9_ = hier könnte ein Fehler vorliegen 
 
 Diese verschwinden automatisch, wenn man das Streckennetz-Debugging deaktiviert.

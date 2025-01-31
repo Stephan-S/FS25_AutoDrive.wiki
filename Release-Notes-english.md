@@ -1,3 +1,21 @@
+# Release 3.0.0.4 (31.01.2025):
+
+## Bugfixes and improvements:
+- fix for patch 1.5 regarding saving
+- lights stay on when AD stops or is stopped and you are sitting in the vehicle #151
+- fix regarding forgetting which filltype was selected #154
+
+## New feature:
+Delete waypoints in a scalable area:
+- select a waypoint (marked waypoint turns green)
+- press <kbd>LALT</kbd> an dhold
+- use the mouse wheel to enlarge or reduce the area to be selected (circle)
+- pressing <kbd>LMB</kbd> deletes the selected waypoints
+- release <kbd>LALT</kbd> to exit the mode
+- when reactivated, the same area (circle) is set, but can be adjusted
+
+***
+
 # Release 3.0.0.2 (18.01.2025):
 
 ## Bugfixes and improvements:

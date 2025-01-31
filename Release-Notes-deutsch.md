@@ -1,3 +1,21 @@
+# Release 3.0.0.4 (31.01.2025):
+
+## Bugfixes und Verbesserungen:
+- Fix für Patch 1.5 bzgl. Speichern
+- Beleuchtung bleibt an, wenn AD stoppt oder gestoppt wird und man im Fahrzeug sitzt #151
+- Fix bzgl. Vergessen, welcher Filltype ausgewählt wurde #154
+
+## Neues Feature:
+Löschen von Wegpunkten in einem skalierbarem Bereich:
+- einen Wegpunkt auswählen (markierter Wegpunkt wird grün)
+- <kbd>LALT</kbd> gedrückt halten 
+- mit dem Mausrad den auszuwählenden Bereich (Kreis) vergrößern oder verkleinern
+- Drücken der <kbd>LMB</kbd> löscht die ausgewählten Wegpunkte
+- <kbd>LALT</kbd> loslassen verlässt den Modus
+- bei erneuter Aktivierung wird der gleiche Bereich (Kreis) eingestellt, kann aber angepasst werden
+
+***
+
 # Release 3.0.0.2 (18.01.2025):
 
 ## Bugfixes und Verbesserungen:

@@ -3,3 +3,4 @@
 ![Folie3](https://github.com/user-attachments/assets/129b5e48-fab8-4419-b89b-e08555bf6d49)
 ![Folie4](https://github.com/user-attachments/assets/d2df7844-711c-4d5a-a9db-5bd6c19231b0)
 ![Folie5](https://github.com/user-attachments/assets/cfcbe877-5edb-4620-b353-498c52eb2a2e)
+![Folie6](https://github.com/user-attachments/assets/92505c35-88fb-4e04-a3c1-e389cc4a62d8)

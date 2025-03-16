@@ -2,6 +2,19 @@ Die Tastenkombinationen können in den LS25-Tastenzuweisungen nachgesehen und/od
 
 Mauszeiger anzeigen/verstecken: mittlere Maustaste
 
+### Frucht-Multiselect
+um diverse Früchte bzw. Ladegüter auszuwählen:
+* Mehrfachauswahl = <kbd>LSTRG</kbd> gedrückt halten + <kbd>LMB</kbd> auf gewünschte Listeneinträge
+* Eintrag aus Mehrfachauswahl löschen = <kbd>LSTRG</kbd> gedrückt halten + <kbd>LMB</kbd> auf zu löschenden Listeneintrag
+* Deselektion = <kbd>LMB</kbd> auf irgendeinen nicht selektierten/markierten Listeneintrag
+* alles auswählen oder löschen = <kbd>LALT</kbd> gedrückt halten + <kbd>LMB</kbd> auf irgendeinen Listeneintrag
+* alles löschen = <kbd>LALT</kbd> gedrückt halten + Linksklick auf irgendeinen Listeneintrag  
+
+Das Symbol vor der Listenauswahl zeigt den Status an, wobei man es per Linksklick ändern kann (nur bei aktivem Multiselect):
+* einzelne Frucht (weiß): es ist nur eine Frucht ausgewählt
+* eine kleine und eine große Frucht (blau): es sind mehrere Früchte ausgewählt und es wird immer die Frucht zuerst gewählt, welche am meisten z.Bsp. in einem Silo vorhanden ist
+* 3 große Früchte (blau): es sind mehrere Früchte ausgewählt und die Früchte werden bei jedem Beladevorgang durchrotiert
+
 ### PDA- und Helfermap
 wenn in den persönlichen Einstellungen aktiviert:
 * oberes Ziel setzen: <kbd>LMB</kbd> auf einen AD-Zielpunkt

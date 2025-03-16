@@ -28,3 +28,6 @@ Press the right CTRL key.
 Close the game and navigate to the folder "Documents\My Games\FarmingSimulator2025\shader_cache". Delete all files contained there.  
 If you now load a savegame, the AD network should be visible again.  
 Note: the cache will be rebuilt and the game may stutter during this time.  
+
+**How can I load fertilizer and seeds?**  
+The keyword is “multiselect” -> https://github.com/Stephan-S/FS25_AutoDrive/wiki/Info:-key-combinations#fruit-multiselect

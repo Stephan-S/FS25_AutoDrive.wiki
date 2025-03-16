@@ -30,3 +30,6 @@ Drücke die rechte STRG-Taste einmal.
 Schließe das Spiel und navigiere in den Ordner "Dokumente\My Games\FarmingSimulator2025\shader_cache". Lösche dort alle enthaltenen Dateien raus.  
 Wenn du nun ein savegame lädst, sollte das AD-Netz wieder sichtbar sein.  
 Hinweis: der Cache wird neu aufgebaut und während dieser Zeit kann es im Spiel zu Rucklern kommen.  
+
+**Wie kann ich Dünger und Saatgut auffüllen lassen?**  
+Das Stichwort lautet "Multiselect" -> https://github.com/Stephan-S/FS25_AutoDrive/wiki/Info:-Tastenkombinationen#frucht-multiselect  

@@ -2,6 +2,18 @@ Many key combinations can be looked up in the FS25 key assignments and/or can be
 
 Show/hide mouse pointer: middle mouse button
 
+### Fruit Multiselect
+to select various fruits or loads:
+* multiple selection = press and hold <kbd>LSTRG</kbd> + <kbd>LMB</kbd> on desired list entries
+* delete entry from multiple selection = press and hold <kbd>LSTRG</kbd> + <kbd>LMB</kbd> on list entry to be deselected
+* deselection = <kbd>LMB</kbd> on any unselected/marked list entry
+* select or unselect everything = press and hold <kbd>LALT</kbd> + <kbd>LMB</kbd> on any list entry  
+
+The icon in front of the list selection shows the status, which can be changed by left-clicking (only when multiselect is active):
+* single fruit (white): only one fruit is selected
+* one small and one large fruit (blue): several fruits are selected and the fruit with the most fruit, e.g. in a silo, is always selected first
+* 3 large fruits (blue): several fruits are selected and the fruits are rotated during each loading process
+
 ### PDA and helper map
 if activated in the personal settings:
 * set upper target point: <kbd>LMB</kbd> on an AD target point

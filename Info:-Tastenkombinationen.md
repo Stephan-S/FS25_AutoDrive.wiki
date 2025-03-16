@@ -7,8 +7,7 @@ um diverse Früchte bzw. Ladegüter auszuwählen:
 * Mehrfachauswahl = <kbd>LSTRG</kbd> gedrückt halten + <kbd>LMB</kbd> auf gewünschte Listeneinträge
 * Eintrag aus Mehrfachauswahl löschen = <kbd>LSTRG</kbd> gedrückt halten + <kbd>LMB</kbd> auf zu löschenden Listeneintrag
 * Deselektion = <kbd>LMB</kbd> auf irgendeinen nicht selektierten/markierten Listeneintrag
-* alles auswählen oder löschen = <kbd>LALT</kbd> gedrückt halten + <kbd>LMB</kbd> auf irgendeinen Listeneintrag
-* alles löschen = <kbd>LALT</kbd> gedrückt halten + Linksklick auf irgendeinen Listeneintrag  
+* alles auswählen oder löschen = <kbd>LALT</kbd> gedrückt halten + <kbd>LMB</kbd> auf irgendeinen Listeneintrag  
 
 Das Symbol vor der Listenauswahl zeigt den Status an, wobei man es per Linksklick ändern kann (nur bei aktivem Multiselect):
 * einzelne Frucht (weiß): es ist nur eine Frucht ausgewählt

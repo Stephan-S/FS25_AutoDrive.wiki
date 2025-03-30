@@ -53,6 +53,13 @@ in edit mode
 * change waypoints between 2 intersections / behind 1 intersection -> change direction: 1. <kbd>LMB</kbd> on crossing waypoint, 2. <kbd>LCTRL</kbd> + <kbd>LMB</kbd> on 1st waypoint behind the crossing
 * delete waypoints between 2 intersections / behind 1 intersection: 1. <kbd>LMB</kbd> on crossing waypoint, 2. <kbd>LShift</kbd> + <kbd>LCTRL</kbd> + <kbd>LALT</kbd> + <kbd>LMB</kbd> on 1st waypoint behind the crossing
 * Curve between 2 waypoints: <kbd>LMB</kbd> to waypoint, point mouse cursor to the other waypoint, turn mouse wheel until the desired curve is reached and then <kbd>LMB</kbd> to the waypoint
+* Delete waypoints in a scalable area:
+> - select a waypoint (marked waypoint turns green)
+> - press <kbd>LALT</kbd> an dhold
+> - use the mouse wheel to enlarge or reduce the area to be selected (circle)
+> - pressing <kbd>LMB</kbd> deletes the selected waypoints
+> - release <kbd>LALT</kbd> to exit the mode
+> - when reactivated, the same area (circle) is set, but can be adjusted
 
 ### Abbreviations
 * <kbd>LMB</kbd> = left mouse button

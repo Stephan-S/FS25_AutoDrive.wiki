@@ -52,7 +52,14 @@ im Editor-Modus:
 * Wegpunkte zwischen 2 Kreuzungen ändern / hinter einer Kreuzung -> Priorität ändern: 1. <kbd>LMB</kbd> auf Kreuzungspunkt, 2. <kbd>LShift</kbd> + <kbd>LMB</kbd> auf 1. Wegpunkt hinter der Kreuzung
 * Wegpunkte zwischen 2 Kreuzungen ändern / hinter einer Kreuzung -> Richtung ändern: 1. <kbd>LMB</kbd> auf Kreuzungspunkt, 2. <kbd>LSTRG</kbd> + <kbd>LMB</kbd> auf 1. Wegpunkt hinter der Kreuzung
 * Wegpunkte zwischen 2 Kreuzungen / hinter einer Kreuzung löschen : 1. <kbd>LMB</kbd> auf den Kreuzungspunkt, 2. <kbd>LShift</kbd> + <kbd>LSTRG</kbd> + <kbd>LALT</kbd> + <kbd>LMB</kbd> auf 1. Wegpunkt hinter der Kreuzung
-* Kurve zwischen 2 Wegpunkten: <kbd>LMB</kbd> auf Wegpunkt, mit dem Mauszeiger auf den anderen Wegpunkt zeigen, Mausrad drehen bis die gewünschte Kurve erreicht ist und dann <kbd>LMB</kbd> auf den Wegpunkt
+* Kurve zwischen 2 Wegpunkten: <kbd>LMB</kbd> auf Wegpunkt, mit dem Mauszeiger auf den anderen Wegpunkt zeigen, Mausrad drehen bis die gewünschte Kurve erreicht ist und dann <kbd>LMB</kbd> auf den Wegpunkt 
+* Löschen von Wegpunkten in einem skalierbarem Bereich: 
+> - einen Wegpunkt auswählen (markierter Wegpunkt wird grün)
+> - <kbd>LALT</kbd> gedrückt halten 
+> - mit dem Mausrad den auszuwählenden Bereich (Kreis) vergrößern oder verkleinern
+> - Drücken der <kbd>LMB</kbd> löscht die ausgewählten Wegpunkte
+> - <kbd>LALT</kbd> loslassen verlässt den Modus
+> - bei erneuter Aktivierung wird der gleiche Bereich (Kreis) eingestellt, kann aber angepasst werden
 
 ### Abkürzungen
 * <kbd>LMB</kbd> = linke Maustaste

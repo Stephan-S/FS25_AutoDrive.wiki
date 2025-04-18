@@ -1,6 +1,8 @@
 Die Tastenkombinationen können in den LS25-Tastenzuweisungen nachgesehen und/oder frei belegt werden.
 
-Mauszeiger anzeigen/verstecken: mittlere Maustaste
+Mauszeiger anzeigen/verstecken: mittlere Maustaste  
+AD HUD öffnen/schließen: <kbd>LALT</kbd> + <kbd>Numpad-0</kbd>  
+AD-Einstellungen: <kbd>LALT</kbd> + <kbd>LSTRG</kbd> + <kbd>Numpad-0</kbd>  
 
 ### Frucht-Multiselect
 um diverse Früchte bzw. Ladegüter auszuwählen:
@@ -32,6 +34,13 @@ im Editor-Modus:
 * orangene Linie aufzeichnen: <kbd>LShift</kbd> + <kbd>LMB</kbd> auf REC
 * braune Linie aufzeichnen: <kbd>LShift</kbd> + <kbd>RMB</kbd> auf REC
 * HINWEIS: sobald man während der Aufzeichnung rückwärts fährt, wird auch eine Rückwärtslinie (hellblau) aufgezeichnet!
+
+### zwei Linien gleichzeitig aufzeichnen (Dual Recording):
+- nur möglich, wenn der Versatz zwischen den Linien nicht 0 ist
+- <kbd>LSTRG</kbd> + <kbd>LMB</kbd> auf Recordbutton = 2 Fahrtrichtungen normal (grüne Linie)
+- <kbd>LSTRG</kbd> + <kbd>RMB</kbd> auf Recordbutton = 2 beideseitig befahrbare Linien (blau)
+- <kbd>LSTRG</kbd> + <kbd>LShift</kbd> + <kbd>LMB</kbd> auf Recordbutton = 2 Fahrtrichtungen Nebenstrecke normal (orangene Linie)
+- <kbd>LSTRG</kbd> + <kbd>LShift</kbd> + <kbd>RMB</kbd> auf Recordbutton -> 2 beideseitig befahrbare Linien als Nebenstrecke (braun)
 
 ### Wegpunkte
 im Editor-Modus:

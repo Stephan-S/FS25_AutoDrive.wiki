@@ -1,44 +1,45 @@
 # Release 3.0.0.6 (18.04.2025):
-**FS version 1.7.x is required!**
+**LS-Version 1.7.x ist notwendig!**
 
-## Bugfixes and improvements:
-* the return of a leased contract vehicle with a current AD order blocks the game #185
-* AD vehicle sunken in the water cannot be reset #159
-* improved water detection
-* calculated length of a drive-through silo shortened by 2 meters #97
-* FPS drops with visible waypoints, especially in editor mode #189
-* display newly created destination points on the PDA
-* selecting a target point with the right mouse button on the PDA does not work
-* HUD is moved with clicks on the PDA
-* improved mouse operations for GUI, HUD, dialogs, etc.
-* crash when stepping onto a tractor after a trailed harvesting machine has been detached #260
-* missing tooltip for pipe distance added #238
-* resetting cached harvester informations when it is reconfigured in the workshop #257
-* filling tree planters with seedlings #133
-* MacDon M1240: reversing & hazard warning light logic #232
-* improved grain door detection (e.g. for Fliegl ASW 271)
-* tailgate remains closed during unloading (e.g. on Krampe SKS 30/1050 and Krone GX520)
-* check the growth status of potatoes and sugar beets to work around an error in Giants SDK #261
-* positioning of the front collision sensor
-* maximum length of the collision box increased to brake earlier at high speed #284 #252
-* improvement for UAL, as it can be deactivated per vehicle
-* when handing over from CP: brake the vehicle if no parking space is assigned #222
-* various improvements in the interface to CoursePlay
-* various corrections to avoid unnecessary errors (also for servers)
-* various updates to the language files (thanks to all translators)
-* bunker silo manager extended to all unloading destination points:
-	- vehicles with the same unloading destination may only approach it one after the other 
-	- this should avoid collisions and traffic jams at the destination (especially when reversing)
-	- empty vehicles may always leave the area 
-	- Note: is set to OFF by default 
+## Bugfixes und Verbesserungen:
+* die Rückgabe eines geleasten Vertragsfahrzeugs mit einem laufenden AD-Auftrag blockiert das Spiel #185
+* AD-Fahrzeug im Wasser kann nicht zurückgesetzt werden #159
+* verbesserte Wassererkennung
+* berechnete Länge eines Durchfahrsilos um 2 Meter gekürzt #97
+* FPS-Drops mit sichtbaren Wegpunkten, bes. im Editormodus #189
+* neue erstellte Zielpunkte auf der PDA anzeigen
+* Auswahl eines Zielpunktes mit der rechten Maustaste auf der PDA funktioniert nicht
+* HUD wird bei Klicks auf der PDA verschoben
+* verbesserte Mausbedienung für GUI, HUD, Dialoge usw.
+* Absturz beim Betreten eines Traktors, nachdem eine angehängte Erntemaschine abgehängt worden ist #260
+* fehlenden Tooltip für Rohrabstand hinzugefügt #238
+* Zurücksetzen von zwischengespeicherten Ernterinformationen, wenn dieser in der Werkstatt neu konfiguriert wird #257
+* Baumpflanzmaschinen mit Setzlingen auffüllen #133
+* MacDon M1240: Rückwärtsfahren & Warnblinkerlogik #232
+* verbesserte Kornschieber-Erkennung (z.Bsp. für Fliegl ASW 271)
+* Heckklappe bleibt beim Abladen geschlossen (z.Bsp. beim Krampe SKS 30/1050 und Krone GX520)
+* den Wachstumszustand von Kartoffeln und Zuckerrüben überprüfen, um einen Fehler im Giants SDK zu umgehen #261
+* Positionierung des Frontkollisionssensors
+* maximale Länge der Kollisionsbox erhöht, um bei hoher Geschwindigkeit früher zu bremsen #284 #252
+* Verbesserung für UAL, da es pro Fahrzeug deaktiviert werden kann
+* bei Übergabe von CP: Fahrzeug bremsen, wenn kein Parkplatz zugewiesen ist #222
+* diverse Verbesserungen in der Schnittstelle zu CoursePlay
+* verschiedene Korrekturen zur Vermeidung von unnötigen Fehlern (auch für Server)
+* diverse Updates der Sprachdateien (danke an alle Übersetzer)
+*
+* Bunkersilo-Manager erweitert auf alle Ablade-Zielpunkte:
+	- Fahrzeuge mit gleichem Entladezielpunkt dürfen diesen nur nacheinander anfahren
+	- dies soll Kollisionen und Staus am Zielpunkt vermeiden (besonders beim rückwärts anfahren)
+	- leere Fahrzeuge dürfen immer den Bereich verlassen
+	- Hinweis: ist standardmäßig auf AUS eingestellt
 
-## New feature:
-record two lines simultaneously (Dual Recording):
-* only possible if the offset between the lines is not 0
-* <kbd>LCTRL</kbd> + <kbd>LMB</kbd> on record button = 2 directions of travel normal (green line)
-* <kbd>LCTRL</kbd> + <kbd>RMB</kbd> on record button = 2 lines that can be traveled on both sides (blue)
-* <kbd>LCTRL</kbd> + <kbd>LShift</kbd> + <kbd>LMB</kbd> on Recordbutton = 2 directions of travel, secondary route normal (orange line)
-* <kbd>LCTRL</kbd> + <kbd>LShift</kbd> + <kbd>RMB</kbd> on record button = 2 double-sided lines as secondary route (brown)
+## Neues Feature:
+zwei Linien gleichzeitig aufzeichnen (Dual Recording):
+* nur möglich, wenn der Versatz zwischen den Linien nicht 0 ist
+* <kbd>LSTRG</kbd> + <kbd>LMB</kbd> auf Recordbutton = 2 Fahrtrichtungen normal (grüne Linie)
+* <kbd>LSTRG</kbd> + <kbd>RMB</kbd> auf Recordbutton = 2 beideseitig befahrbare Linien (blau)
+* <kbd>LSTRG</kbd> + <kbd>LShift</kbd> + <kbd>LMB</kbd> auf Recordbutton = 2 Fahrtrichtungen Nebenstrecke normal (orangene Linie)
+* <kbd>LSTRG</kbd> + <kbd>LShift</kbd> + <kbd>RMB</kbd> auf Recordbutton -> 2 beideseitig befahrbare Linien als Nebenstrecke (braun)
 
 ***
 

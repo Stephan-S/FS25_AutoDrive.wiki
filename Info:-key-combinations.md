@@ -1,6 +1,8 @@
 Many key combinations can be looked up in the FS25 key assignments and/or can be freely assigned there.
 
-Show/hide mouse pointer: middle mouse button
+Show/hide mouse pointer: middle mouse button  
+open/close AD HUD: <kbd>LALT</kbd> + <kbd>Numpad-0</kbd>  
+openAD settings: <kbd>LALT</kbd> + <kbd>LCTRL</kbd> + <kbd>Numpad-0</kbd>  
 
 ### Fruit Multiselect
 to select various fruits or loads:
@@ -32,6 +34,13 @@ in edit mode (while driving)
 * record orange line: <kbd>LShift</kbd> + <kbd>LMB</kbd> on REC
 * record brown line: <kbd>LShift</kbd> + <kbd>RMB</kbd> on REC
 * NOTE: as soon as you reverse during recording, a reverse line (light blue) will be recorded!
+
+### record two lines simultaneously (Dual Recording):
+- only possible if the offset between the lines is not 0
+- <kbd>LCTRL</kbd> + <kbd>LMB</kbd> on record button = 2 directions of travel normal (green line)
+- <kbd>LCTRL</kbd> + <kbd>RMB</kbd> on record button = 2 lines that can be traveled on both sides (blue)
+- <kbd>LCTRL</kbd> + <kbd>LShift</kbd> + <kbd>LMB</kbd> on Recordbutton = 2 directions of travel, secondary route normal (orange line)
+- <kbd>LCTRL</kbd> + <kbd>LShift</kbd> + <kbd>RMB</kbd> on record button = 2 double-sided lines as secondary route (brown)
 
 ### Waypoints
 in edit mode

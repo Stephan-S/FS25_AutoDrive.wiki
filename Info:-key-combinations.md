@@ -4,8 +4,8 @@ Show/hide mouse pointer: middle mouse button
 
 ### Fruit Multiselect
 to select various fruits or loads:
-* multiple selection = press and hold <kbd>LSTRG</kbd> + <kbd>LMB</kbd> on desired list entries
-* delete entry from multiple selection = press and hold <kbd>LSTRG</kbd> + <kbd>LMB</kbd> on list entry to be deselected
+* multiple selection = press and hold <kbd>LCTRL</kbd> + <kbd>LMB</kbd> on desired list entries
+* delete entry from multiple selection = press and hold <kbd>LCTRL</kbd> + <kbd>LMB</kbd> on list entry to be deselected
 * deselection = <kbd>LMB</kbd> on any unselected/marked list entry
 * select or unselect everything = press and hold <kbd>LALT</kbd> + <kbd>LMB</kbd> on any list entry  
 
@@ -64,8 +64,8 @@ in edit mode
 ### Abbreviations
 * <kbd>LMB</kbd> = left mouse button
 * <kbd>RMB</kbd> = right mouse button
-* <kbd>LCTRL</kbd> = left STRG key
-* <kbd>RCTRL</kbd> = right STRG key
+* <kbd>LCTRL</kbd> = left CTRL key
+* <kbd>RCTRL</kbd> = right CTRL key
 * <kbd>LALT</kbd> = left ALT key
 * <kbd>LShift</kbd> = left Shift key
 * <kbd>RShift</kbd> = right Shift key

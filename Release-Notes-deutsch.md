@@ -26,7 +26,6 @@
 * diverse Verbesserungen in der Schnittstelle zu CoursePlay
 * verschiedene Korrekturen zur Vermeidung von unnötigen Fehlern (auch für Server)
 * diverse Updates der Sprachdateien (danke an alle Übersetzer)
-*
 * Bunkersilo-Manager erweitert auf alle Ablade-Zielpunkte:
 	- Fahrzeuge mit gleichem Entladezielpunkt dürfen diesen nur nacheinander anfahren
 	- dies soll Kollisionen und Staus am Zielpunkt vermeiden (besonders beim rückwärts anfahren)

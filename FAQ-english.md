@@ -30,4 +30,5 @@ If you now load a savegame, the AD network should be visible again.
 Note: the cache will be rebuilt and the game may stutter during this time.  
 
 **How can I load fertilizer and seeds?**  
-The keyword is “multiselect” -> https://github.com/Stephan-S/FS25_AutoDrive/wiki/Info:-key-combinations#fruit-multiselect
+The keyword is “multiselect” -> https://github.com/Stephan-S/FS25_AutoDrive/wiki/Info:-key-combinations#fruit-multiselect  
+The reason for this is that you can decide for yourself whether, for example, fertilizer should also be filled into a seed drill for a job or not.

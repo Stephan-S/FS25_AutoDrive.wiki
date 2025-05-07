@@ -33,3 +33,4 @@ Hinweis: der Cache wird neu aufgebaut und während dieser Zeit kann es im Spiel 
 
 **Wie kann ich Dünger und Saatgut auffüllen lassen?**  
 Das Stichwort lautet "Multiselect" -> https://github.com/Stephan-S/FS25_AutoDrive/wiki/Info:-Tastenkombinationen#frucht-multiselect  
+Der Grund hierfür ist, das man so selber entscheiden kann, ob z.Bsp. für einen Auftrag auch Dünger in eine Sämaschine eingefüllt werden soll oder eben nicht.

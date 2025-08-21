@@ -1,5 +1,5 @@
 # Release 3.0.0.6 (18.04.2025):
-**FS version 1.7.x is required!**
+**FS version 1.7.x (or higher) is required!**
 
 ## Bugfixes and improvements:
 - the return of a leased contract vehicle with a current AD order blocks the game #185

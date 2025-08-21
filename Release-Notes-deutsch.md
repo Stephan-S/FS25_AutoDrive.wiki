@@ -1,5 +1,5 @@
 # Release 3.0.0.6 (18.04.2025):
-**LS-Version 1.7.x ist notwendig!**
+**LS-Version 1.7.x (oder höher) ist notwendig!**
 
 ## Bugfixes und Verbesserungen:
 * die Rückgabe eines geleasten Vertragsfahrzeugs mit einem laufenden AD-Auftrag blockiert das Spiel #185

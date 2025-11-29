@@ -21,7 +21,8 @@ Du kannst AD im SP, gehosteten MP und auf einem Server benutzen. Es gibt nur 2 S
  
 **AutoDrive startet nicht / wird nicht in der Modliste angezeigt**  
 Löche alle ZIP Dateien mit dem Namen "AutoDrive" aus deinem mods-Ordner raus.  
-Lade anschließend die Datei von hier neu runter: https://github.com/Stephan-S/FS25_AutoDrive/releases/latest/download/FS25_AutoDrive.zip  
+Lade anschließend die Datei von hier neu runter: https://github.com/Stephan-S/FS25_AutoDrive/releases/latest/download/FS25_AutoDrive.zip
+Achte darauf, das die Datei mit dem Originalnamen gespeichert wird und am Ende nicht (1) oder ähnliches steht.    
 
 **Die Wegpunkte werden nicht mehr angezeigt aber die Linien schon**  
 Drücke die rechte STRG-Taste einmal.  

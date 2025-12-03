@@ -38,7 +38,11 @@ record two lines simultaneously (Dual Recording):
 - <kbd>LCTRL</kbd> + <kbd>LMB</kbd> on record button = 2 directions of travel normal (green line)
 - <kbd>LCTRL</kbd> + <kbd>RMB</kbd> on record button = 2 lines that can be traveled on both sides (blue)
 - <kbd>LCTRL</kbd> + <kbd>LShift</kbd> + <kbd>LMB</kbd> on Recordbutton = 2 directions of travel, secondary route normal (orange line)
-- <kbd>LCTRL</kbd> + <kbd>LShift</kbd> + <kbd>RMB</kbd> on record button = 2 double-sided lines as secondary route (brown)# Release 3.0.0.4 (31.01.2025):
+- <kbd>LCTRL</kbd> + <kbd>LShift</kbd> + <kbd>RMB</kbd> on record button = 2 double-sided lines as secondary route (brown)
+
+***
+
+# Release 3.0.0.4 (31.01.2025):
 
 ## Bugfixes and improvements:
 - fix for patch 1.5 regarding saving

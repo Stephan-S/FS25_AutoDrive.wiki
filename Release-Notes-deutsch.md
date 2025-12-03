@@ -1,3 +1,42 @@
+# Release 3.0.0.8 (03.12.2025):
+## Bugfixes und Verbesserungen:
+- Mauszeiger deaktivieren, wenn ein Spieler ein Fahrzeug verlässt #143
+- AD-Fahrer ignorieren nun die Einstellung für den automatischen Motorstart vom LS #280
+- UAL lädt nicht ab, wenn die Zielpunkte zum Abladen rotiert werden
+- Zugnutzung mit AD führt zu LUA-Fehlern #262
+- Tanken schicken per Tastenkombi füllt Anhänger/Aufbauten (Diesel) #320
+- Problem in der Synchro im MP #347
+- zu dichtes Auffahren auf KI-Verkehr #398
+- Problem mit unbekannter "specialization" #405
+- Ballen werden nicht entladen, bevor AD losfährt #291
+- Optimierung Abfahrer bzgl. Frucht verlassen
+- Abspeichern von Fahrzeugeinstellungen und Wiederherstellen in einem anderen funktioniert nicht #412
+- weniger Nachrichten von AD im MP:
+	- sitzt ein Spieler im Fahrzeug, werden sie ihm mit 'X' angezeigt aber für alle anderen Spieler nicht
+	- sitzt kein Spieler im Fahrzeug, werden sie mit '->' und 'X' für alle Spieler des gleichen Hofes angezeigt
+	- Benachrichtigungen für Fahrzeuge, in welchem kein Spieler sitzt aber zu einem anderen Hof gehören, werden gar nicht angezeigt
+- Optimierung im Lenkverhalten und Kollisionserkennung:
+	- "Distanz Vorausschauen (Lenkung)" entfernt, wird nun per Fahrzeug ermittelt
+	- Kollisionserkennung folgt nun besser der Lenkung
+	- Kurven werden "runder" gefahren (ggfs. Kursanpassungen erforderlich)
+
+## Neue Features:
+- AD-Zielpunktanzeige #243
+	- Benutzer können für sich einstellen, ob AD-Zielpunkte auf der Helferkarte im Hauptmenü, auf der Minimap im Spiel, auf beiden oder auf keiner der Karten angezeigt werden sollen.
+- Bearbeitung des Streckennetzes im Baumenü "Landschaftsgestaltung" möglich #101:
+	- Spieler muss in einem Fahrzeug sitzen
+	- das HUD wird nicht angezeigt
+	- Bearbeitung nur per Maus- und Tastaturkombinationen möglich
+- Abfahrerseite in Ernter einstellbar (greift aber nur für Ernter mit beweglichem Entladerohr wie z.Bsp. bei Häckslern) #313
+- UAL-Filltypes können in AD ausgewählt werden (siehe Wiki-Eintrag) #249 #316
+- hintereinander liegende Durchfahrsilos:
+	- zwei oder mehr hintereinander liegende Bunkersilos werden als ein einziges Silo behandelt
+	- die Entladegeschwindigkeit wird entsprechend berechnet, um sicherzustellen, dass die Entladung über die gesamte Länge von zwei oder mehr separaten Bunkersilos erfolgt
+	- Bunkersilos in einer Reihe müssen die gleiche Breite haben aber die Länge kann unterschiedlich sein
+	- die Flächen von Bunkersilos können mit einer zugewiesenen Tastenkombination angezeigt werden (LS-Tastenbelegung "AD: Entwickleraktion")
+
+***
+
 # Release 3.0.0.6 (18.04.2025):
 **LS-Version 1.7.x (oder höher) ist notwendig!**
 

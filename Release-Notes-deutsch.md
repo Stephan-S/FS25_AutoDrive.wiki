@@ -29,6 +29,7 @@
 	- Bearbeitung nur per Maus- und Tastaturkombinationen möglich
 - Abfahrerseite in Ernter einstellbar (greift aber nur für Ernter mit beweglichem Entladerohr wie z.Bsp. bei Häckslern) #313
 - UAL-Filltypes können in AD ausgewählt werden (siehe Wiki-Eintrag) #249 #316
+	- für genaue Details: https://github.com/Stephan-S/FS25_AutoDrive/wiki/Universal-AutoLoad-deutsch
 - hintereinander liegende Durchfahrsilos:
 	- zwei oder mehr hintereinander liegende Bunkersilos werden als ein einziges Silo behandelt
 	- die Entladegeschwindigkeit wird entsprechend berechnet, um sicherzustellen, dass die Entladung über die gesamte Länge von zwei oder mehr separaten Bunkersilos erfolgt

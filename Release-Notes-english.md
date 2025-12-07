@@ -28,7 +28,8 @@
 	- the HUD will not be displayed
 	- editing is only possible using mouse and keyboard shortcuts
 - unload side adjustable in harvesters (only applies to harvesters with movable unloading pipes, such as choppers) #313
-- UAL fill types can be selected in AD (see wiki entry) #249 #316
+- UAL fill types can be selected in AD #249 #316  
+	- check for further details: https://github.com/Stephan-S/FS25_AutoDrive/wiki/Universal-AutoLoad-english
 - Consecutive drive-through silos:
 	- two or more drive-through silos in a row are treated as a single silo
 	- the unloading speed is calculated accordingly to ensure that unloading takes place over the entire length of two or more separate drive-through silos

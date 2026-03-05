@@ -1,3 +1,26 @@
+# Release 3.0.1.0 (05.03.2026):
+## Bugfixes und Verbesserungen:
+- Verkehrserkennung: aufgrund der asynchronen Überprüfung des Verkehrs auf der Fahrtroute konnte es vorkommen, dass nahegelegene Fahrzeuge unbeabsichtigt stecken bleiben. Dies sollte nun durch eine synchrone Überprüfung vermieden werden.
+- fehlende automatische Reparatur: bei lang andauerndem Aufträgen fehlte die Überprüfung auf automatische Reparatur
+- Ladevorgang: weiterfahren, wenn eine kleine Menge geladen wurde und die Einstellung für Weiterfahren bei leerem Silo aktiv ist
+- Ladevorgang: Entladehöhe beim Rückwärtsfahren berücksichtigen, d.h. Befüllen Sämaschinen/Streuer/Anhänger mit Bigbags
+- Erweiterung der AD-Farbzuweisungen auf die Kopfzeile und den Hintergrund des HUD sowie die Farbe des Zieltextes
+- automatisches Verbinden im Editormodus im MP, außer für sekundäre Dualrouten (Tastenkombi zu ähnlich zum Löschen von Streckenteilen)
+- Support für das Bunkersilo aus dem Highlands Fishing-DLC
+- Pfadberechnung bzgl. Kollisionshöhe angepasst (min. 5 Meter), um Kollisionen zu vermeiden und ein Hängenbleiben in Bäumen zu verhindern
+- Popup-Meldung hinzufügt, wenn ein Fahrzeug während der Fahrt stecken bleibt
+- im Bearbeitungsmodus war es möglich, Wegpunkte unterhalb des KI-Bildschirms zu manipulieren
+- beim Einsatz der MacDon-Schwadaufnahme für Drescher funktionierte das aktive Abfahren nicht
+
+## neues Feature:
+Erweiterung der "Vorfahrtsregelung" auf alle Wegpunkte, welche mind. 3 Verbindungen aufweisen:
+- wenn mehrere Fahrzeuge einen gemeinsamen Wegpunkt passieren, sich jedoch aus unterschiedlichen Richtungen nähern, wird einem Priorität (Vorfahrt) gewährt
+- 4 Wegpunkte vor dem Kreuzungspunkt wird gewartet und 4 Punkte danach der Kreuzungspunkt wieder freigegeben
+- auf Zwei-Wege-Strecken wird proaktiv entlang der gesamten Zwei-Wege-Strecke Priorität gewährt (wie bisher auch)
+- Kreuzungswegpunkte, welche für diese Regelung in Frage kommen, werden hellblau statt rot angezeigt
+
+***
+
 # Release 3.0.0.8 (03.12.2025):
 ## Bugfixes und Verbesserungen:
 - Mauszeiger deaktivieren, wenn ein Spieler ein Fahrzeug verlässt #143

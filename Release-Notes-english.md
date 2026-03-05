@@ -1,3 +1,26 @@
+# Release 3.0.1.0 (05.03.2026):
+## Bugfixes and improvements:
+- Traffic detection: Due to asynchronous traffic checks along the route, nearby vehicles could sometimes get stuck unintentionally. This should now be avoided by synchronous checks.
+- no automatic repair: for long-running jobs, there was no check for automatic repair.
+- loading task: continue if small amount was loaded and setting for continue on empty silo is active
+- loading task: consider unload level while loading in reverse driving, i.e. filling multiple bigbags into seeders/spreader/trailer
+- extended the AD color assignments to header and background of the HUD and the destination text color
+- automatic connection in editor mode in MP, except for secondary dual routes (key combination too similar to deleting route sections)
+- support for the bunker silo from the Highlands Fishing DLC
+- collision detection: the vehicle height was set to at least 5 m to avoid collisions and prevent it from getting stuck in trees
+- pop-up message added when a vehicle gets stuck while driving
+- it was possible to manipulate Waypoints underneath the AI screen when edit mode was active
+- when using the MacDon swath pick-up for threshers, active driving did not work
+
+## New feature:
+Extension of the “right of way rule” to all waypoints that have at least 3 connections:
+- if several vehicles pass a common waypoint but approach from different directions, priority (right of way) is granted.
+- wait for 4 waypoints before the intersection point and release the intersection point again after 4 points
+- on two-way routes, priority is proactively granted along the entire two-way route (as before)
+- intersection waypoints that are eligible for this regulation are displayed in light blue instead of red
+
+***
+
 # Release 3.0.0.8 (03.12.2025):
 ## Bugfixes and improvements:
 - disable mouse pointer when a player leaves a vehicle #143

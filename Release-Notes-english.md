@@ -1,3 +1,15 @@
+# Release 3.0.1.2 (March 27, 2026):
+## Bug fixes and improvements:
+- fixed an issue with active unloading of harvesters
+- fixed an issue with loading seeds and fertilizer on seeders
+- fixed an issue with loading more than one trailer
+- improved detection of harvested and withered crops (especially root crops)
+- the mouse cursor will be automatically shown/hidden when opening/closing the AD-HUD 
+- settings for lights and rotating beacons are now vehicle-specific again
+- if the "If silo empty" option is set to "Drive on" a few loading attempts will still be made before the process continues
+
+***
+
 # Release 3.0.1.0 (05.03.2026):
 ## Bugfixes and improvements:
 - Traffic detection: Due to asynchronous traffic checks along the route, nearby vehicles could sometimes get stuck unintentionally. This should now be avoided by synchronous checks.

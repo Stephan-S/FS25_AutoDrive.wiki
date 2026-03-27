@@ -1,3 +1,15 @@
+# Release 3.0.1.2 (27.03.2026):
+## Bugfixes und Verbesserungen:
+- Problem bei aktivem Abfahren von Erntern korrigiert
+- Problem mit dem Beladen von Saatgut und Dünger bei Sämaschinen behoben
+- Problem mit dem Beladen von mehr als einem Anhänger behoben
+- Erkennung von abgeernteten und verdorrten Früchten verbessert (bes. bei Erdfrüchten)
+- beim Öffnen/Schließen des AD-HUD wird automatisch der Mauszeiger angezeigt/versteckt
+- Einstellungen für Licht und Rundumleuchte sind nun wieder fahrzeugspezifisch
+- ist die Option "Wenn Silo leer" auf "weiterfahren" eingestellt, werden dennoch ein paar Ladeversuche unternommen, bevor der Vorgang fortgesetzt wird
+
+***
+
 # Release 3.0.1.0 (05.03.2026):
 ## Bugfixes und Verbesserungen:
 - Verkehrserkennung: aufgrund der asynchronen Überprüfung des Verkehrs auf der Fahrtroute konnte es vorkommen, dass nahegelegene Fahrzeuge unbeabsichtigt stecken bleiben. Dies sollte nun durch eine synchrone Überprüfung vermieden werden.

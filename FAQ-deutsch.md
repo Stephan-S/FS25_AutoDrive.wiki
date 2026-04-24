@@ -22,6 +22,7 @@ Du kannst AD im SP, gehosteten MP und auf einem Server benutzen. Es gibt nur 2 S
 Löche alle ZIP Dateien mit dem Namen "AutoDrive" aus deinem mods-Ordner raus.  
 Lade anschließend die Datei von hier neu runter: https://github.com/Stephan-S/FS25_AutoDrive/releases/latest/download/FS25_AutoDrive.zip  
 Achte darauf, das die Datei mit dem Originalnamen gespeichert wird und am Ende nicht (1) oder ähnliches steht.    
+Wichtig ist auch, das der LS auf der neuesten Version gepatcht ist.    
 
 ### Die Wegpunkte werden im Editormodus nicht mehr angezeigt aber die Linien schon
 Drücke die rechte STRG-Taste einmal.  

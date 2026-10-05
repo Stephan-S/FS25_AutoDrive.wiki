@@ -1,3 +1,64 @@
+# Release 3.0.1.4 (05.10.2026):
+## Bugfixes und Verbesserungen:
+- Zugphysik:
+	- soll "kaputte" Züge vermeiden, falls sie unterhalb der Wasserlinie fahren
+	- solche Züge können nicht zurückgesetzt werden sondern in der vehicles.xml muss isBroken="true" gelöscht werden
+	- verbesserte Physik, um ein Abdriften aus den Be- und Entladepositionen zu vermeiden
+
+- Abfahrer hält zu spät vor dem Fruchtende, so das Ernter beim Wenden blockiert werden #524
+
+- AD fährt nicht unter (inaktive) Förderbänder #535
+
+- AD belädt Tanks statt nur das Zugfahrzeug zu betanken #560
+
+- Einstellung „Warten bis Silo leer“ entfernt:
+	- es wird nur noch gewartet wenn:
+        > rotierendes Beladen NICHT aktiviert ist  
+        > am Ziel der eingestellte Füllstand nicht erreicht ist  
+        > ist 0% eingestellt, wird immer weiter gefahren, unabhängig ob und wieviel geladen wurde  
+	- hinzugefügt: Laden von Bigbag etc. mit Multiselect (z.Bsp. in Sämaschinen mit Düngereinheit)
+	- Hinweis: bei Universal Autoload hat sich nichts geändert (siehe Wiki-Eintrag)
+
+- Bunkersiloerkennung verbessert:
+	- Ermittlung innere Abmessungen
+	- Abstand zur Erkennung verbundener Silos auf 1 Meter erhöht
+
+- Aktivierungszeit nach Übergabe vom Helfer, CP oder UAL an AD auf 2 Sekunden erhöht
+
+- Fahrzeuge schaukeln sich auf #486
+
+- Wegfindung auf Feldern:
+	- angepasste Hinderniserkennung
+	- erhöhte Schrittanzahl für A-Star
+
+- Objekte, welche mit Gurten am Fahrzeug/Anbaugerät befestigt sind, werden nicht mehr als Kollisionsobjekt erkannt sondern gehören zum Fahrzeug wie Anbaugeräte
+
+- der Giants-Helfer startet auf einem neuem Feld nun auch einen neuen Job statt wie bisher zum vorherigen Feld zu fahren und dort fortzusetzen
+
+- AD fährt nicht unter der Schlauchbrücke aus dem PnH-DLC durch #570
+
+- kleinere Fehler abgefangen (nil-Checks)
+
+## neue Features:
+- Erzeugung von Feldpunkten im Editor-Modus (Fanglinie)
+	- das Fahrzeug muss auf einem Feld abgestellt werden und dieses muss (Teil) einer landwirtschaftlichen Fläche sein (auf der Karte sichtbar und anhand einer Nummer auswählbar sein)
+	- die Vorgaben können in den "Globalen Einstellungen" vorgenommen werden:
+        > Feldpunkte Versatz = Abstand der Wegpunkte zur Feldgrenze  
+        > Feldpunkte max. Abstand = max. Abstand zwischen den Wegpunkten  
+	- Standard-Tastenkombination: LCTRL + LSHIFT + F
+	- Wichtig:
+        > Feldpunkte können je nach Einstellung mehrfach erstellt werden, d.h. Feldpunkte werden nur auf dem jeweiligen Feld gelöscht und neu erstellt  
+        > das Feld kann gewechselt und die Punkte für jedes Feld separat neu erstellt werden, solange das Spiel bzw. der Spielstand nicht verlassen worden ist  
+        > nach einem Neustart des Spiels bzw. Spielstandes werden die Feldpunkte nicht mehr gelöscht und neu erstellt sondern sie müssen dann manuell gelöscht werden  
+
+- Copy&Paste:
+	- LSHIFT + "C" = kopiert ALLE für die Aufgabe notwendigen AD-Einstellungen eines Fahrzeugs in die Zwischenablage
+	- LSHIFT + "V" = fügt die Infos aus der Zwischenablage in ein Fahrzeug ein
+
+HINWEIS: die Tastenbelegungen können natürlich den persönlichen Bedürfnissen angepasst werden!
+
+***
+
 # Release 3.0.1.2 (27.03.2026):
 ## Bugfixes und Verbesserungen:
 - Problem bei aktivem Abfahren von Erntern korrigiert

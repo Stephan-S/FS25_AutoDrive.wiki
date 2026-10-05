@@ -1,4 +1,65 @@
-# Release 3.0.1.2 (March 27, 2026):
+# Release 3.0.1.4 (05.10.2026):
+## Bug fixes and improvements:
+- train physics:
+	- avoid broken trains if drive underneath water plane
+	- a broken train could not be reset ingame, only via vehicles.xml (isBroken="true" must be removed)
+	- enhanced physics to avoid drift out of un-/load positions
+
+- unloader stops too late before the end of the row, so that the harvester may become blocked when turning #524
+
+- AD does not drive under (inactive) conveyor belts #535
+
+- AD refuels the attached tanks instead of just the vehicle unit #560
+
+- setting „If silo empty“ removed:
+	- waiting only occurs when:
+        > rotary loading is NOT enabled  
+        > the set fill level has not been reached at the destination  
+        > if fill level is set to 0%, the vehicle will continue driving regardless of whether or how much it has been charged  
+	- added: loading big bags, etc., using Multiselect (e.g. in seeders with a fertilizer unit)
+	- note: nothing has changed regarding Universal Autoload (see the Wiki page)
+
+- improved bunker silo detection:
+	- determining internal dimensions
+	- the detection range for connected silos has been increased to 1 meter
+
+- activation time after handoff from the helper, CP or UAL to AD increased to 2 seconds
+
+- vehicles are swerving on the road #486
+
+- pathfinding on fields:
+	- adaptive obstacle detection
+	- increased number of steps for A-Star
+
+- objects secured to the vehicle or attachment with straps are no longer recognized as collision objects but are considered as part of the vehicle, just like attachments
+
+- the Giants helper will start a new job on a new field instead of traveling to the previous field and continuing there
+
+- AD does not drive through the hose bridge of the PnH-DLC #570
+
+- minor errors were caught (fe. nil-checks)
+
+**New features:**
+- creating field points in editor mode (catch line)
+	- the vehicle must be parked on a field and that field must be (part of) an agricultural area (visible on the map and selectable by a number).
+	- settings can be found in “Global Settings”:
+        > Fieldpoint Offset = distance from the waypoints to the field boundary  
+        > Field point max. distance = max. distance between waypoints  
+	- default keyboard shortcut: LCTRL + LSHIFT + F
+	- important:
+        > field points can be created multiple times depending on the settings; they are only deleted and recreated within the respective field  
+        > the field can be switched and resetted for each field separately as long as the game was exited or current game save left  
+        > after restarting the game or loading a save, the field points are no longer deleted and recreated - they must be deleted manually  
+
+- Copy&Paste:
+	- LSHIFT + "C" = copies ALL of a vehicle's AD settings required for the task to the clipboard
+	- LSHIFT + "V" = inserts the information from the clipboard into a vehicle
+
+NOTE: all key combinations can be changed!
+
+***
+
+# Release 3.0.1.2 (27.03.2026):
 ## Bug fixes and improvements:
 - fixed an issue with active unloading of harvesters
 - fixed an issue with loading seeds and fertilizer on seeders

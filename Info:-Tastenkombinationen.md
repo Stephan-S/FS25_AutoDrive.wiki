@@ -1,4 +1,4 @@
-Die Tastenkombinationen können in den LS25-Tastenzuweisungen nachgesehen und/oder frei belegt werden.
+### Die Tastenkombinationen können in den LS25-Tastenzuweisungen nachgesehen und/oder frei belegt werden.
 
 Mauszeiger anzeigen/verstecken: mittlere Maustaste  
 AD HUD öffnen/schließen: <kbd>LALT</kbd> + <kbd>Numpad-0</kbd>  
@@ -26,6 +26,10 @@ wenn in den persönlichen Einstellungen aktiviert:
 * Zuweisung löschen (im Editor-Modus): <kbd>LALT</kbd> + <kbd>RMB</kbd> auf P im HUD
 * zum Parkplatz schicken: <kbd>LMB</kbd> auf P
 
+### Copy&Paste:
+- <kbd>LShift</kbd> + <kbd>C</kbd> = kopiert ALLE für die Aufgabe notwendigen AD-Einstellungen eines Fahrzeugs in die Zwischenablage
+- <kbd>LShift</kbd> + <kbd>V</kbd> = fügt die Infos aus der Zwischenablage in ein Fahrzeug ein
+
 ### Strecken aufzeichnen (während dem Fahren)
 im Editor-Modus:
 * grüne Linie aufzeichnen: <kbd>LMB</kbd> auf REC
@@ -41,6 +45,9 @@ im Editor-Modus:
 - <kbd>LSTRG</kbd> + <kbd>RMB</kbd> auf Recordbutton = 2 beideseitig befahrbare Linien (blau)
 - <kbd>LSTRG</kbd> + <kbd>LShift</kbd> + <kbd>LMB</kbd> auf Recordbutton = 2 Fahrtrichtungen Nebenstrecke normal (orangene Linie)
 - <kbd>LSTRG</kbd> + <kbd>LShift</kbd> + <kbd>RMB</kbd> auf Recordbutton -> 2 beideseitig befahrbare Linien als Nebenstrecke (braun)
+
+### Erzeugung von Feldpunkten im Editor-Modus (Fanglinie):
+- <kbd>LCTRL</kbd> + <kbd>LShift</kbd> + <kbd>F</kbd>
 
 ### Wegpunkte
 im Editor-Modus:

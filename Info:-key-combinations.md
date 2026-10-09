@@ -1,4 +1,4 @@
-Many key combinations can be looked up in the FS25 key assignments and/or can be freely assigned there.
+### Many key combinations can be looked up in the FS25 key assignments and/or can be freely assigned and changed there.
 
 Show/hide mouse pointer: middle mouse button  
 open/close AD HUD: <kbd>LALT</kbd> + <kbd>Numpad-0</kbd>  
@@ -26,6 +26,10 @@ if activated in the personal settings:
 * delete parking lot (in edit mode): <kbd>LALT</kbd> + <kbd>RMB</kbd> on P in the HUD
 * send to parking lot: <kbd>LMB</kbd> on P in the HUD
 
+### Copy&Paste:
+- <kbd>LShift</kbd> + <kbd>C</kbd> = copies ALL of a vehicle's AD settings required for the task to the clipboard
+- <kbd>LShift</kbd> + <kbd>V</kbd> = inserts the information from the clipboard into a vehicle
+
 ### Lines
 in edit mode (while driving)
 * record green line: <kbd>LMB</kbd> on REC
@@ -41,6 +45,9 @@ in edit mode (while driving)
 - <kbd>LCTRL</kbd> + <kbd>RMB</kbd> on record button = 2 lines that can be traveled on both sides (blue)
 - <kbd>LCTRL</kbd> + <kbd>LShift</kbd> + <kbd>LMB</kbd> on Recordbutton = 2 directions of travel, secondary route normal (orange line)
 - <kbd>LCTRL</kbd> + <kbd>LShift</kbd> + <kbd>RMB</kbd> on record button = 2 double-sided lines as secondary route (brown)
+
+### creating field points in editor mode (catch line):
+- <kbd>LCTRL</kbd> + <kbd>LShift</kbd> + <kbd>F</kbd>
 
 ### Waypoints
 in edit mode
